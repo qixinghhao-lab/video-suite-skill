@@ -1,0 +1,36 @@
+# Local project outputs
+素材/
+粗剪/
+精剪/
+分镜/
+分析/
+文案/
+字幕/
+绮楀壀/
+
+# Media and generated video artifacts
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.aac
+*.flac
+*.ass
+*.srt
+
+# Caches and temp files
+.cache/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+*.bak
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
